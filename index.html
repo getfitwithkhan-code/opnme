@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motu Hai Aap - Sereen!</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            overflow: hidden;
+            height: 100vh;
+        }
+
+        .header-container {
+            margin-top: 50px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .name-tag {
+            font-size: 5rem;
+            color: #ffcc00;
+            text-shadow: 4px 4px 10px rgba(0,0,0,0.8);
+            margin: 0;
+            animation: wobble 2s ease-in-out infinite;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: white;
+            text-shadow: 2px 2px 5px #000;
+            margin-top: 0;
+        }
+
+        /* Wobble animation for Sereen's name */
+        @keyframes wobble {
+            0%, 100% { transform: rotate(-3deg); }
+            50% { transform: rotate(3deg); }
+        }
+
+        .animation-container {
+            position: absolute;
+            bottom: 30px;
+            width: 100%;
+            height: 350px;
+        }
+
+        .character {
+            position: absolute;
+            bottom: 0;
+            animation: moveAcross 8s linear infinite;
+        }
+
+        .fat-man {
+            width: 180px;
+            animation-duration: 5s;
+            z-index: 5;
+        }
+
+        .elephant {
+            width: 320px;
+            animation-duration: 10s;
+            z-index: 2;
+        }
+
+        @keyframes moveAcross {
+            0% { left: -400px; }
+            100% { left: 100vw; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-container">
+        <h1 class="name-tag">SEREEN</h1>
+        <h2>Motu hai ap, hn motu hai ap!</h2>
+    </div>
+
+    <div class="animation-container">
+        <img class="character elephant" src="elephant.gif" alt="Elephant">
+        <img class="character fat-man" src="fat-man-running.gif" alt="Running Man">
+    </div>
+
+</body>
+</html>
